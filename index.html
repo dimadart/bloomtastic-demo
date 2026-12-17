@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Private preview</title>
+<style>
+body{min-height:100dvh;margin:0;background:#f8f5fa;color:#291f31;font:17px/1.45 system-ui;display:grid;place-items:center}
+main{max-width:24rem;padding:26px;text-align:center}
+strong{font-size:23px;letter-spacing:-.04em}
+button,input{font:inherit;border:1px solid #918198;border-radius:15px;padding:13px;box-sizing:border-box;width:100%;margin-block:6px}
+button{background:#49305c;color:white;cursor:pointer}
+@media(prefers-color-scheme:dark){body{background:#201e23;color:#f9f7fb}button{background:#e2ccf8;color:#241a2e}}
+</style>
+<main><strong>Private preview</strong>
+<p role="status">Opening the latest version…</p>
+<form hidden><label>Paste your private link<input type="password" required autocomplete="off" autocapitalize="none"></label>
+<button>Open preview</button></form><button id="retry" hidden>Try again</button></main>
+<script src="vault.js"></script><script src="launch.js"></script>
+</html>
