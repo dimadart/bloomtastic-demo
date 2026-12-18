@@ -17,6 +17,11 @@ async function serve(name,request){
  const headers={'Cache-Control':'private, no-store','Referrer-Policy':'no-referrer'}
  if(name==='manifest.webmanifest'){
   const manifest={...meta.manifest,start_url:meta.manifest.start_url+fragment}
+  if(new URL(request.url).searchParams.has('practice')){
+   manifest.name=manifest.short_name='Bloom Practice'
+   manifest.id='./?practice'
+   manifest.start_url=meta.manifest.start_url+'&practice'+fragment
+  }
   return new Response(JSON.stringify(manifest),{headers:{...headers,'Content-Type':'application/manifest+json'}})
  }
  if(!Object.hasOwn(meta.index,name))return new Response(null,{status:404})
